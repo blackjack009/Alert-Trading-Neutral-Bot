@@ -1,0 +1,33 @@
+exchange_name: bybit
+timeframe: "15m"
+candle_limit: 200
+polling_interval_seconds: 60
+
+telegram_bot_token: "YOUR_TELEGRAM_BOT_TOKEN"
+telegram_chat_id: "YOUR_TELEGRAM_CHAT_ID"
+
+openai_api_key: ""
+openai_model: "gpt-4.1-mini"
+
+bybit_api_key: "YOUR_BYBIT_API_KEY"
+bybit_api_secret: "YOUR_BYBIT_API_SECRET"
+
+market_type: "swap"
+futures_symbols:
+  BTC: "BTC/USDT:USDT"
+  ETH: "ETH/USDT:USDT"
+  SOL: "SOL/USDT:USDT"
+  BNB: "BNB/USDT:USDT"
+  XRP: "XRP/USDT:USDT"
+
+outlook_timeframes:
+  - "30m"
+  - "1h"
+  - "4h"
+  - "1d"
+
+outlook_intervals_seconds:
+  "30m": 1800
+  "1h": 3600
+  "4h": 14400
+  "1d": 86400

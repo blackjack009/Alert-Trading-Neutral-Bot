@@ -1,0 +1,7 @@
+rsi_upper: 75
+rsi_lower: 25
+zscore_upper: 2.0
+zscore_lower: -2.0
+cooldown_minutes: 45
+min_confidence: 70
+
